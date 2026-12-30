@@ -1,6 +1,6 @@
-# Paperbase — Personal Offline Document Library
+# Simple — Personal Offline Document Library
 
-Paperbase is a mobile-friendly, installable web app. It extracts text from PDF, DOCX and plain-text files, stores the original file and extracted text in IndexedDB on the current browser/device, and lets you search and read that content offline after the app has loaded once.
+Simple is a mobile-friendly, installable web app. It extracts text from PDF, DOCX and plain-text files, stores the original file and extracted text in IndexedDB on the current browser/device, and lets you search and read that content offline after the app has loaded once.
 
 ## Run locally
 
@@ -28,7 +28,7 @@ To enable cross-device sync, connect your own Supabase project:
    VITE_SUPABASE_ANON_KEY=YOUR_SUPABASE_PUBLISHABLE_OR_ANON_KEY
    ```
 5. Restart the dev server or rebuild and deploy. Never put a service-role key in the frontend.
-6. Create an account in Paperbase, sign in, and press Sync on each device while online. The app downloads cloud documents into that device's IndexedDB, making them available offline there.
+6. Create an account in Simple, sign in, and press Sync on each device while online. The app downloads cloud documents into that device's IndexedDB, making them available offline there.
 
 ### Supabase SQL
 
